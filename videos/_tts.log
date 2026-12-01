@@ -6932,3 +6932,5 @@ ERROR: ffmpeg exited with code 146
 2026-11-30 05:04 seslendirme tamam: 9 sahne, motor ['gemini:Puck'], 30.2 sn
 2026-12-01 04:57 gemini: tamam: gemini-3.8-flash-tts/Puck, 7 sahne, 23.8 sn
 2026-12-01 04:57 seslendirme tamam: 7 sahne, motor ['gemini:Puck'], 28.9 sn
+2026-12-01 04:58 gemini: tamam: gemini-3.8-flash-tts/Puck, 9 sahne, 31.1 sn
+2026-12-01 04:58 seslendirme tamam: 9 sahne, motor ['gemini:Puck'], 37.8 sn
