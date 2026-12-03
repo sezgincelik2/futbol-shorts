@@ -7013,3 +7013,5 @@ ERROR: ffmpeg exited with code 8
 
 2026-12-03 04:58 gemini: tamam: gemini-3.8-flash-tts/Puck, 10 sahne, 38.7 sn
 2026-12-03 04:58 seslendirme tamam: 10 sahne, motor ['gemini:Puck'], 45.7 sn
+2026-12-03 05:04 gemini: tamam: gemini-3.8-flash-tts/Puck, 8 sahne, 27.2 sn
+2026-12-03 05:04 seslendirme tamam: 8 sahne, motor ['gemini:Puck'], 32.8 sn
