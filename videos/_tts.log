@@ -6944,3 +6944,70 @@ ERROR: ffmpeg exited with code 146
 2026-12-02 04:57 seslendirme tamam: 9 sahne, motor ['gemini:Puck'], 53.5 sn
 2026-12-02 05:02 gemini: tamam: gemini-3.8-flash-tts/Puck, 8 sahne, 27.1 sn
 2026-12-02 05:02 seslendirme tamam: 8 sahne, motor ['gemini:Puck'], 33.0 sn
+2026-12-03 04:56 gemini: tamam: gemini-3.8-flash-tts/Puck, 8 sahne, 25.3 sn
+2026-12-03 04:56 seslendirme tamam: 8 sahne, motor ['gemini:Puck'], 30.9 sn
+2026-12-03 04:56 yt-dlp tüm denemeler başarısız: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=tv: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=web_creator: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=mweb: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=web_embedded: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=default,tv: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+ || nocookie: 
+
+ERROR: ffmpeg exited with code 8
+
+
+ERROR: ffmpeg exited with code 8
+
+2026-12-03 04:56 yt-dlp tüm denemeler başarısız: 
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=tv: 
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=web_creator: 
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=mweb: 
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=web_embedded: 
+
+ERROR: ffmpeg exited with code 8
+ || youtube:player_client=default,tv: 
+
+ERROR: ffmpeg exited with code 8
+ || nocookie: 
+
+ERROR: ffmpeg exited with code 8
+
