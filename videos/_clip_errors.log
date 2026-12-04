@@ -607,3 +607,13 @@ ERROR: ffmpeg exited with code 8
 
 ERROR: ffmpeg exited with code 8
 
+https://www.youtube.com/watch?v=5v0CqFJUaVM start=40.0: yt-dlp: ERROR: [youtube] 5v0CqFJUaVM: The uploader has not made this video available in your country
+This video is available in Norway.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+ | ERROR: [youtube] 5v0CqFJUaVM: The uploader has not made this video available in your country
+This video is available in Norway.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+ | ERROR: [youtube] 5v0CqFJUaVM: The uploader has not made this video available in your country
+This video is available in Norway.
+You might want to use a VPN or a proxy server (with --proxy) to workaround.
+
