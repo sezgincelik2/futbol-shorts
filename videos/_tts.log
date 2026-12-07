@@ -7057,3 +7057,5 @@ This video is avai
 2026-12-06 04:56 gemini: gemini-3.8-flash-tts HTTP 503: b'{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later'
 2026-12-06 04:56 gemini: tamam: gemini-3.8-flash-tts/Puck, 10 sahne, 47.4 sn
 2026-12-06 04:56 seslendirme tamam: 10 sahne, motor ['gemini:Puck'], 54.9 sn
+2026-12-07 04:54 gemini: bölme güvensiz (sahne 4: beklenen 12.4s, bulunan 16.9s), edge-tts
+2026-12-07 04:54 seslendirme tamam: 9 sahne, motor ['edge:tr-TR-AhmetNeural'], 49.9 sn
